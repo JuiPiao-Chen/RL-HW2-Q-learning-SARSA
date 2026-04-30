@@ -1,0 +1,4 @@
+require/
+__pycache__/
+*.pyc
+.claude/
